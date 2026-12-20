@@ -1,1 +1,1 @@
-https://yourdoman/like?uid=14307670967&region=IND&key=Anurag
+https://like-api-v1-one.vercel.app/like?uid=6000283287&region=IND&key=Anurag
